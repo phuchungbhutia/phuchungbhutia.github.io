@@ -1,8 +1,8 @@
 ---
 title: "The 90-Day Blueprint to Becoming a Full-Stack Developer: From Zero to AI-Powered Apps"
-date: "2026-08-04T10:00:00+05:30"
+date: "2026-08-04"
 categories: ["Web Development", "Software Engineering"]
-tags: ["Full Stack", "JavaScript", "React", "Node.js", "DevOps", "AI", "Career Roadmap"]
+tags: ["Full Stack", "JavaScript", "AI", "Career Roadmap"]
 ---
 
 Ninety days sounds tight. If you ask ten senior engineers how long it takes to become job-ready, most will say a year or two. They aren't lying, but they are assuming traditional computer science degree timelines or casual self-study. If you cut out the noise, focus on production-grade tools, and ship real projects every single week, three months is plenty of time to build a formidable foundation.
