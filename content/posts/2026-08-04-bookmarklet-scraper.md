@@ -1,8 +1,8 @@
 ---
 title: "Building a High-Speed Parallel Bookmarklet Scraper for eGramSwaraj and Sikkim LFA Portals"
-date: "2026-08-04T10:00:00+05:30"
-categories: ["Web Scraping", "JavaScript", "Data Extraction"]
-tags: ["eGramSwaraj", "Sikkim LFA", "Bookmarklet", "Async JS", "Regex", "DOM Mining"]
+date: "2026-08-04"
+categories: ["Web Scraping", "JavaScript"]
+tags: ["eGramSwaraj", "Bookmarklet", "Regex", "DOM Mining"]
 ---
 
 # Deep-Dive Engineering: Scraping Government Accounting Portals at Scale
